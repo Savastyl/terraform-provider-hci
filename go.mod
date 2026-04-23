@@ -1,6 +1,6 @@
 module github.com/hypertec-cloud/terraform-provider-hci
 
-go 1.17
+go 1.23.0
 
 require (
 	github.com/hashicorp/terraform-plugin-sdk/v2 v2.8.0
@@ -67,7 +67,7 @@ require (
 	go.opencensus.io v0.22.4 // indirect
 	golang.org/x/lint v0.0.0-20200302205851-738671d3881b // indirect
 	golang.org/x/mod v0.3.0 // indirect
-	golang.org/x/oauth2 v0.0.0-20200107190931-bf48bf16ab8d // indirect
+	golang.org/x/oauth2 v0.27.0 // indirect
 	golang.org/x/tools v0.0.0-20200713011307-fd294ab11aed // indirect
 	golang.org/x/xerrors v0.0.0-20191204190536-9bdfabe68543 // indirect
 	google.golang.org/api v0.29.0 // indirect
